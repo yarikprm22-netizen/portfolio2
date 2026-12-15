@@ -1,0 +1,798 @@
+body {
+    background-color: #101216;
+}
+
+section{
+    margin-bottom: 100px;
+}
+.text-box {
+    color: #F8FAFC;
+    font-family: 'Roboto', sans-serif;
+    margin: 20px auto;
+}
+
+.myself-card {
+    padding: 20px;
+    background-color: #1A1E25;
+    border-radius: 15px;
+    border-left: 4px solid #303744;
+}
+
+.about-me {
+    display: flex;
+    background-color: #1A1E25;
+    padding: 20px;
+    border-radius: 15px;
+    border-left: 4px solid #303744;
+
+}
+
+.img {
+    width: 400px;
+    height: auto;
+    border-radius: 15px;
+}
+
+
+.aboutme-text{
+    font-family: 'Roboto', sans-serif;
+    color: white;
+}
+
+.about-text{
+    color:white;
+    font-family: 'Roboto', sans-serif;
+}
+
+.btn{
+    background-color: #3988FF;
+    display:inline-block;
+    color: #F1F3F5;
+    padding: 10px;
+    font-family: 'Roboto', sans-serif;
+    text-decoration: none;
+    font-weight: 500;
+    border-radius: 10px;
+    border: 1px solid transparent;
+    transition: all 0.25s ease;
+}
+
+.btn:hover{
+    background-color: #5AA0FF;
+    transform: translateY(-2px);
+}
+
+.shop-card{
+    background-color: #1a1e25;
+    border-radius: 15px;
+    border-left: 4px solid #303744;
+    padding: 10px;
+    margin:20px;
+}
+
+.shop-card-title{
+    font-family: 'Roboto', sans-serif;
+    font-size:larger;
+    color: #F1F3F5;
+}
+
+.shop-card-coast{
+    font-family: 'Roboto', sans-serif;
+    color: #F1F3F5;
+    font-size: larger;
+    transition: all 0.25s ease;
+}
+
+.shop-card:hover{
+    background-color: #242B35;
+    transform: translateY(-2px);
+}
+
+.skills-card-title{
+    margin-top: 20px;
+    color:#F1F3F5;
+    font-family: 'Roboto', sans-serif;
+}
+
+.Skills-card {
+    margin-top: 20px;
+    background-color:#1A1E25;
+    border-radius: 15px;
+    border: 1px solid #303744;
+    border-left: 4px solid #303744;
+    padding: 15px;
+    margin: 20px;
+    transition: all 0.25s ease;
+}
+
+.Skills-card:hover{
+    background-color: #242B35;
+    transform: translateY(-2px);
+}
+
+.shop-title{
+    color:#F1F3F5;
+    font-family: 'Roboto', sans-serif;
+    text-align: center;
+}
+
+.text{
+    color:#F1F3F5;
+    font-family:'Roboto', sans-serif;
+    text-align: center;
+}
+
+.navigation{
+    margin-bottom: 70px;
+}
+
+.navig{
+    
+}
+
+html {
+    scroll-behavior: smooth; /* Плавная прокрутка к нужному блоку при клике */
+}
+
+/* Закреплённая панель навигации */
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: rgba(16, 18, 22, 0.85); /* Полупрозрачный тёмный фон */
+    backdrop-filter: blur(12px);              /* Эффект матового стекла */
+    border-bottom: 1px solid #303744;
+    padding: 14px 0;
+    margin-bottom: 40px;
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    color: #F1F3F5;
+    font-size: 1.25rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+/* Обычные пункты меню (чтобы не спорили с главной кнопкой) */
+.nav-link {
+    color: #94A3B8;
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: all 0.25s ease;
+}
+
+.nav-link:hover {
+    color: #F1F3F5;
+    background-color: #1A1E25;
+}
+
+/* Важно: отступ при якорном переходе, чтобы шапка не закрывала заголовок */
+section {
+    scroll-margin-top: 90px;
+    margin-bottom: 80px;
+}
+
+/* Адаптив шапки для телефонов */
+@media (max-width: 640px) {
+    .header-inner {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .navigation {
+        justify-content: center;
+    }
+}
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: rgba(16, 18, 22, 0.85);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid #303744;
+    padding: 14px 0;
+    margin-bottom: 40px;
+
+    /* Добавляем плавный выезд и скрытие шапки */
+    transition: transform 0.3s ease;
+}
+
+/* Класс, который JS будет вешать при скролле вниз */
+.header.header-hidden {
+    transform: translateY(-100%);
+}
+
+/* Стиль активного пункта меню */
+.nav-link.active {
+    color: #3988FF;
+    background-color: rgba(57, 136, 255, 0.12);
+}
+
+/* === СТИЛИ СТРАНИЦЫ SETUP.HTML === */
+
+.top-nav {
+    margin-bottom: 20px;
+}
+
+.back-link {
+    display: inline-block;
+    text-decoration: none;
+    color: #334155;
+    font-weight: 600;
+    font-size: 16px;
+    transition: transform 0.2s ease;
+}
+
+.back-link:hover {
+    transform: translateX(-4px);
+    text-decoration: underline;
+}
+
+/* Шапка вишлиста с калькулятором */
+.setup-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.setup-intro {
+    flex: 1;
+    min-width: 280px;
+}
+
+.total-box {
+    background-color: #1A1E25;
+    border: 2px solid #303744;
+    border-radius: 14px;
+    padding: 18px 24px;
+    text-align: right;
+    min-width: 240px;
+    box-shadow: 0 4px 12px rgba(59, 130, 246, 0.1);
+}
+
+.total-label {
+    display: block;
+    font-size: 14px;
+    color: #303744;
+    margin-bottom: 6px;
+}
+
+.total-price-wrap {
+    font-size: 28px;
+    font-weight: 700;
+    color: #F1F3F5;
+    margin-bottom: 10px;
+}
+
+.select-all-btn {
+    background-color: #2563eb;
+    color: #F1F3F5;
+    border: 1px solid #303744;
+    border-radius: 8px;
+    padding: 6px 14px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.select-all-btn:hover {
+    background-color: #3b82f6;
+}
+
+/* Главный контейнер списка */
+.wish-list {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+/* Карточка товара (нечетные: картинка слева, текст справа) */
+.wish-list-card {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    background-color: #1A1E25;
+    border: 1px solid #303744;
+    border-left: 5px solid #303744;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+    
+    /* Начальное состояние до появления при скролле */
+    opacity: 0;
+    transform: translateX(-30px);
+    transition: opacity 0.6s ease, transform 0.6s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+/* Четные карточки (зубцы: картинка справа, текст слева) */
+.wish-list > .wish-list-card:nth-child(even) {
+    flex-direction: row-reverse;
+    border-left: 1px solid #303744;
+    border-right: 5px solid #303744;
+    transform: translateX(30px);
+}
+
+/* Класс видимости, который добавляет JS при прокрутке */
+.wish-list-card.visible {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* Подсветка карточки при включенной галочке */
+.wish-list-card.selected {
+    background-color: #242B35;
+    box-shadow: 0 8px 22px rgba(59, 130, 246, 0.12);
+}
+
+/* Картинка в полный рост без обрезки */
+.img-wishlist {
+    width: auto;
+    max-width: 260px;
+    height: 320px;
+    object-fit: contain;
+    flex-shrink: 0;
+    padding: 16px;
+    background-color: #ffffff;
+    transition: transform 0.3s ease;
+}
+
+.wish-list-card:hover .img-wishlist {
+    transform: scale(1.04);
+}
+
+/* Текстовый блок */
+.text-box {
+    flex: 1;
+    padding: 24px 32px;
+    color: #F1F3F5;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.head-wishlist {
+    margin: 0 0 12px 0;
+    font-size: 22px;
+    color: #F1F3F5;
+}
+
+.info-wishlist {
+    margin: 0 0 20px 0;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #F1F3F5;
+}
+
+/* Нижняя панель с ценой и чекбоксом */
+.wish-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 16px;
+    border-top: 1px solid #303744;
+}
+
+.wish-price {
+    font-size: 20px;
+    font-weight: 700;
+    color: #F1F3F5;
+}
+
+.wish-check {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    color: #2563eb;
+    user-select: none;
+    padding: 6px 12px;
+    border-radius: 8px;
+    background-color: #eff6ff;
+    transition: background-color 0.2s ease;
+}
+
+.wish-check:hover {
+    background-color: #dbeafe;
+}
+
+.wish-check input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #3b82f6;
+    cursor: pointer;
+}
+
+/* Адаптив под смартфоны */
+@media (max-width: 768px) {
+    .wish-list-card,
+    .wish-list > .wish-list-card:nth-child(even) {
+        flex-direction: column;
+        border-left: 1px solid #cbd5e1;
+        border-right: 1px solid #cbd5e1;
+        border-top: 5px solid #3b82f6;
+        transform: translateY(20px);
+    }
+
+    .wish-list-card.visible {
+        transform: translateY(0);
+    }
+
+    .img-wishlist {
+        max-width: 100%;
+        height: 260px;
+    }
+
+    .text-box {
+        padding: 20px;
+    }
+}
+
+/* === СТИЛИ ФОРМЫ ОБРАТНОЙ СВЯЗИ === */
+.contact-card {
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-left: 5px solid #3b82f6;
+    border-radius: 14px;
+    padding: 32px;
+    margin-top: 48px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+}
+
+.contact-title {
+    margin: 0 0 8px 0;
+    font-size: 26px;
+    color: #0f172a;
+}
+
+.contact-subtitle {
+    margin: 0 0 24px 0;
+    font-size: 16px;
+    color: #475569;
+}
+
+/* Плашка об успешной отправке */
+.alert-success {
+    background-color: #dcfce7;
+    color: #166534;
+    border: 1px solid #86efac;
+    border-radius: 10px;
+    padding: 14px 18px;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* Два верхних поля в один ряд на ПК */
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.form-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #334155;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 14px;
+    background-color: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    font-size: 15px;
+    font-family: inherit;
+    color: #0f172a;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    background-color: #ffffff;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.submit-btn {
+    align-self: flex-start;
+    background-color: #3b82f6;
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    padding: 14px 28px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.submit-btn:hover {
+    background-color: #2563eb;
+    transform: translateY(-2px);
+}
+
+.submit-btn:active {
+    transform: translateY(0);
+}
+
+/* Адаптив формы под телефон */
+@media (max-width: 640px) {
+    .form-row {
+        flex-direction: column;
+    }
+    .submit-btn {
+        width: 100%;
+    }
+}
+
+.pc-img{
+    width: auto;
+    max-width: 380px;
+    height: 320px;
+    object-fit: contain;
+    flex-shrink: 0;
+    padding: 16px;
+    background-color: #ffffff;
+    transition: transform 0.3s ease;
+}
+
+.text-box-pc {
+    color:#F1F3F5;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 24px 32px;
+    font-size: 14.5px;
+    line-height: 1.45;
+
+}
+
+.pc{
+    background-color: #1A1E25;
+    border: 1px solid #303744;
+    border-left: 5px solid #303744;
+    border-radius: 14px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+
+}
+
+.Skills-name{
+    margin-top: 48px;
+}
+/* === ПОЛНЫЙ АДАПТИВ ПОД СМАРТФОНЫ И ПЛАНШЕТЫ === */
+@media (max-width: 900px) {
+    /* На планшетах карточки стека встают по 2 в ряд */
+    .skills-in-IT {
+        flex-wrap: wrap;
+    }
+
+    .Skills-card {
+        flex: 1 1 calc(50% - 20px);
+    }
+}
+
+@media (max-width: 768px) {
+    /* Уменьшаем боковые поля экрана, чтобы дать карточкам больше ширины */
+    body {
+        padding: 20px 12px;
+    }
+
+    .container {
+        padding: 0 8px;
+    }
+
+    /* Компактные отступы и шрифты в приветствии и шапке вишлиста */
+    .my-info {
+        padding: 20px;
+        margin-bottom: 24px;
+    }
+
+    .my-info-head {
+        font-size: 24px;
+    }
+
+    /* Карточки стека на главной (index.html) выстраиваются в 1 столбик */
+    .skills-in-IT {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .Skills-card {
+        flex: 1 1 100%;
+        padding: 18px 20px;
+    }
+
+    /* Блок калькулятора в шапке setup.html растягивается на всю ширину */
+    .setup-header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .total-box {
+        width: 100%;
+        text-align: left;
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+    }
+
+    .select-all-btn {
+        align-self: flex-start;
+    }
+
+    /* ВСЕ карточки (и гитары, и сборка ПК) перестраиваются в аккуратный столбик */
+    .wish-list-card,
+    .wish-list > .wish-list-card:nth-child(even),
+    .pc {
+        flex-direction: column;
+        align-items: stretch;
+        border-left: 1px solid #303744;
+        border-right: 1px solid #303744;
+        border-top: 5px solid #303744;
+        transform: translateY(20px);
+    }
+
+    .wish-list-card.visible {
+        transform: translateY(0);
+    }
+
+    /* Картинки гитар и ПК занимают всю ширину верха карточки */
+    .img-wishlist,
+    .pc-img {
+        width: 100%;
+        max-width: 100%;
+        height: 240px;
+        padding: 16px;
+        border-bottom: 1px solid #334155;
+    }
+
+    /* Текстовая часть внутри всех карточек */
+    .text-box,
+    .text-box-pc {
+        padding: 18px 20px;
+    }
+
+    .head-wishlist {
+        font-size: 19px;
+    }
+
+    .info-wishlist {
+        font-size: 15px;
+    }
+
+    /* Нижняя панель с ценой и кнопкой «В расчет» */
+    .wish-bottom {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+}
+.Skills-name {
+    color: #F1F3F5;
+    font-family: 'Roboto', sans-serif;
+    text-align:center
+}
+
+.skam {
+    color:#F1F3F5;
+    font-family: 'Roboto', sans-serif;
+    text-align: center;
+}
+
+.skam-text{
+    color: #F1F3F5;
+    font-family: 'Roboto', sans-serif;
+    text-align: center;
+    font-size: larger;
+}
+/* Красивые списки с точками внутри карточек навыков */
+.ul-text {
+    font-family: 'Roboto', sans-serif;
+    color: #F1F3F5;
+    padding-left: 20px;         /* Отступ слева, чтобы точки не вылезали за границу карточки */
+    margin: 12px 0 0 0;
+    list-style-type: disc;      /* Классические круглые точки */
+}
+
+.ul-text li {
+    margin-bottom: 8px;         /* Расстояние между пунктами */
+    line-height: 1.5;
+}
+
+.ul-text li::marker {
+    color: #3988FF;             /* Делаем сами точки акцентного синего цвета */
+    font-size: 1.1em;
+}
+
+/* Начальное состояние для плавного появления карточек навыков и услуг */
+.Skills-card,
+.shop-card {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: opacity 0.5s ease, transform 0.5s ease, background-color 0.25s ease;
+}
+
+/* Конечное состояние после появления при скролле */
+.Skills-card.visible,
+.shop-card.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.telegram-card {
+    background-color: #1A1E25;
+    border: 1px solid #303744;
+    border-left: 5px solid #3988FF;
+    border-radius: 15px;
+    padding: 32px;
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.telegram-card .contact-title {
+    margin: 0 0 12px 0;
+    font-size: 26px;
+    color: #F1F3F5;
+}
+
+.telegram-card .contact-subtitle {
+    margin: 0 auto 24px auto;
+    max-width: 520px;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #94A3B8;
+}
+
+/* Выравниваем иконку самолётика и текст внутри кнопки */
+.tg-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 28px;
+    font-size: 16px;
+    font-weight: 600;
+}
